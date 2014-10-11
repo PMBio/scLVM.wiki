@@ -11,4 +11,5 @@ scLVM builds on Gaussian process latent variable models and mixed linear models.
 
 ###Links
 - [FAQ](https://github.com/PMBio/scLVM/wiki/FAQ)
-- [Contact](https://github.com/PMBio/scLVM/wiki/contact)
+- [Contact](https://github.com/PMBio/scLVM/wiki/Contact)
+- [Installation(https://github.com/PMBio/scLVM/wiki/Installation)
