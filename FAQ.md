@@ -1,5 +1,8 @@
 ####How do I install scLVM?
- Please have a look at the installation section of the README file. In brief, you need python 2.7 and [limix](https://github.com/PMBio/limix) and some dependencies (scipy, pylab, h5py).
+ Please have a look at the [installation section](https://github.com/PMBio/scLVM/wiki/Installation). In brief, you need python 2.7 with [limix](https://github.com/PMBio/limix) and some other dependencies (scipy, pylab, h5py).
+
+####How do I get started?
+A good starting point is the ipython notebook `tcells_demo.ipynb` in the ./demo folder. You can view a html version of the notebook or open it using `ipython notebook` and reproduce the results from our paper. The notebook requires an hdf5 data file containing the relevant data (normalised read counts etc., see below). We generate this data structure in R, and illustrate in `transform_counts_demo.Rmd` how this was done for the T-cell data. 
 
 ####Who is behind scLVM?
 scLVM was mainly developed at EMBL-EBI, in the groups of Oliver Stegle and John Marioni.
@@ -17,22 +20,21 @@ Have a look at `transform_counts_demo.Rmd`. Here we illustrate how to we normali
 
 ####What exactly is stored in the hdf5 file?
 scLVM requires the following input:
- - Normalised gene expression data: LogNcountsMmus
- -Technical noise (in log space): LogVar_techMmus
- - Gene symbols: gene_names
- - Heterogeneous genes (boolean vector): genes_heterogen
- - Cell cycle genes (vector of indices): cellcyclegenes_filter
+ - Normalised gene expression data
+ -Technical noise (in log space)
+ - Gene symbols
+ - Heterogeneous genes (boolean vector)
+ - Cell cycle genes (vector of indices)
 Check out our R demo scripts on how to generate these data form your raw read counts.
 
 ####scLVM uses spike-ins to estimate the technical noise. What if I don't have spike-ins?
 If you don't have spike ins, you can use a log-linear fit to estimate the relation between mean read count and squared coefficient of variation. This can then be interpreted as baseline variation and used in lieu of the technical noise estimates form spike-ins. For details on this procedure, have a look at the supplement of or paper.
 
 ####The correlation analysis is very slow. Is that normal?
-As scLVM evaluates the pairwise correlations between all genes, this can take some time. However, if you have access to a cluster (or several cores on the machine you work on), it is straight-forward to parallelise the analysis. Have a look at the `run_analysisTcell.py` script - here we illustrate how this can be done. We also provide a script to collect the results from the individual run, `run_collect.py`.
+As scLVM evaluates the pairwise correlations between all genes, this can take some time. However, if you have access to a cluster (or several cores on the machine you work on), it is straight-forward to parallelise the analysis. Have a look at the `run_analysisTcell.py` script - here we illustrate how this can be done. We also provide a script to collect the results from the individual runs, `run_collect.py`.
 
 ####How do I cite scLVM?
 Please cite our scLVM as follows:
 
 Buettner F, Natarajan KN, Casale FP, Proserpio V, Scialdone A, Theis FJ, Teichmann SA, Marioni JC & Stegle O, 2014. Accounting for cell-to-cell heterogeneity in single-cell RNA-Seq data reveals novel structure between cells, Nat Biotech, in press.
-
 
