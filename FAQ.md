@@ -2,7 +2,7 @@
  Please have a look at the [installation section](https://github.com/PMBio/scLVM/wiki/Installation). In brief, you need python 2.7 with [limix](https://github.com/PMBio/limix) and some other dependencies (scipy, pylab, h5py).
 
 ####How do I get started?
-A good starting point is the ipython notebook `tcells_demo.ipynb` in the ./demo folder. You can view a html version of the notebook or open it using `ipython notebook` and reproduce the results from our paper. The notebook requires an hdf5 data file containing the relevant data (normalised read counts etc., see below). We generate this data structure in R, and illustrate in `transform_counts_demo.Rmd` how this was done for the T-cell data. 
+A good starting point is the ipython notebook `tcells_demo.ipynb` in the ./demo folder. You can view a html version of the notebook or open it using `ipython notebook` and reproduce the results from our paper. The notebook requires an hdf5 data file containing the [relevant data](https://github.com/PMBio/scLVM/wiki/FAQ#what-exactly-is-stored-in-the-hdf5-file) (normalised read counts etc.). We generate this data structure in R, and illustrate in `transform_counts_demo.Rmd` how this was done for the T-cell data. 
 
 ####Who is behind scLVM?
 scLVM was mainly developed at EMBL-EBI, in the groups of Oliver Stegle and John Marioni.
@@ -37,4 +37,3 @@ As scLVM evaluates the pairwise correlations between all genes, this can take so
 Please cite our scLVM as follows:
 
 Buettner F, Natarajan KN, Casale FP, Proserpio V, Scialdone A, Theis FJ, Teichmann SA, Marioni JC & Stegle O, 2014. Accounting for cell-to-cell heterogeneity in single-cell RNA-Seq data reveals novel structure between cells, Nat Biotech, in press.
-
