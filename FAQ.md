@@ -5,7 +5,7 @@
 A good starting point is the ipython notebook `tcells_demo.ipynb` in the ./demo folder. You can view a html version of the notebook or open it using `ipython notebook` and reproduce the results from our paper. The notebook requires an hdf5 data file containing the [relevant data](https://github.com/PMBio/scLVM/wiki/FAQ#what-exactly-is-stored-in-the-hdf5-file) (normalised read counts etc.). We generate this data structure in R, and illustrate in `transform_counts_demo.Rmd` how this was done for the T-cell data. 
 
 ####Who is behind scLVM?
-scLVM was mainly developed at EMBL-EBI, in the groups of Oliver Stegle and John Marioni.
+scLVM was mainly developed at EMBL-EBI, in the groups of Oliver Stegle and John Marioni and at the Institute of Computational Biology, Helmholtz Zentrum München. Software was written by Florian Buettner, Paolo Casale and Oliver Stegle. For more details have a look at our [accompanying publication](https://github.com/PMBio/scLVM#references).
 
 ####Where can I learn more about the scLVM algorithm ?
 Check out our recent paper on scLVM which is currently in press:
