@@ -5,6 +5,8 @@
 
 * scLVM relies heavily on [limix](https://github.com/PMBio/limix), which can be installed using ``pip install limix`` on most systems.
 
-* If you would like to use the non-linear GPLVM for visualisation, you require the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
+* If you would like to use the non-linear GPLVM for visualisation, you we suggest you use the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
 
 * Preprocessing setps are executed in R and require R>3.0
+
+* If you would like to use the R wrapper you need to install [rPython](http://cran.r-project.org/web/packages/rPython/). In case you have several python versions installed on your machine, have a look [here](http://cran.r-project.org/web/packages/rPython/INSTALL) on how you can make sure you use the correct version (2.7).
