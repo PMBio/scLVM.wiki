@@ -13,7 +13,7 @@ Check out our recent paper on scLVM which is currently in press:
 Buettner F, Natarajan KN, Casale FP, Proserpio V, Scialdone A, Theis FJ, Teichmann SA, Marioni JC & Stegle O, 2014. Accounting for cell-to-cell heterogeneity in single-cell RNA-Seq data reveals novel structure between cells, Nat Biotech, in press.
 
 ####Is there an R-package?
-Currently, we only provide the python implementation. However, we are actively working on an interface for R which will allow you to run scLVM from R.
+As scLVM was originally written in python, we recommend using the native python implementation as demonstrated in the tutorials and ipython notebooks on github. However, we also provide an R wrapper. Note that this is not a native R implementation of scLVM, but calls the relevant python code from within R. That is why, in order to run scLVM form within R, you still need to install python 2.7 with scipy, h5py, numpy and pylab. 
 
 ####scLVM requires an hdf5 file. How do I generate it?
 Have a look at `transform_counts_demo.Rmd`. Here we illustrate how to we normalise raw read counts, test for significant variability of genes over technical noise and retrieve cell-cycle annotated genes.
