@@ -9,6 +9,8 @@ scLVM can be used to:
 
 scLVM builds on Gaussian process latent variable models and mixed linear models. Our modelling approach is based on efficient inference algorithms implemented in [limix](https://github.com/PMBio/limix).
 
+scLVM was primarily designed to account for cell-cycle induced heterogeneities in single-cell RNA-seq data where cell cycle is the primary soure of variability. For other use cases tutorials will follow shortly.
+
 ###Links
 - [FAQ](https://github.com/PMBio/scLVM/wiki/FAQ)
 - [Contact](https://github.com/PMBio/scLVM/wiki/Contact)
