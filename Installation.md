@@ -30,7 +30,7 @@
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7-config ./python2.7.9-config``
     * Start R in the console and type: install.packages("rPython", type = "source")
   * Install scLVM:
-    * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTAL scLVM_0.99.1.tar.gz``
+    * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTALL scLVM_0.99.1.tar.gz``
 
 * In case ``pip install limix`` doesn't work, you can try to install limix from source
   * Install scons (e.g. using ``brew install scons`` on Mac)
