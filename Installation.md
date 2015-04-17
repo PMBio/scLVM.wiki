@@ -35,6 +35,6 @@
 * In case ``pip install limix`` doesn't work, you can try to install limix from source
   * Install scons (e.g. using ``brew install scons`` on Mac)
   * Download/clone limix from github
-  * in the limix folder run ``scons -j 4 --reswig --CXXflags=--stdlib=libc++``
+  * In the limix-master folder type ``scons -j 4 --reswig --CXXflags=--stdlib=libc++``
 
     
