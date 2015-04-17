@@ -3,7 +3,7 @@
 * It requires Python 2.7 with
   - scipy, h5py, numpy, pylab
 
-* scLVM relies heavily on [limix](https://github.com/PMBio/limix) (version 0.6.4 or higher), which can be installed using ``pip install limix`` on most systems.
+* scLVM relies heavily on [limix](https://github.com/PMBio/limix) (version 0.6.4 or higher), which can be installed using ``pip install limix`` on most systems (see also below if this doesn't work).
 
 * If you would like to use the non-linear GPLVM for visualisation, you we suggest you use the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
 
@@ -18,9 +18,8 @@
     * ``brew update && brew upgrade``
   * Install python: ``brew install python``
   * Install python packages
-    * ``brew install openblas``
-    * ``brew install numpy --with-openblas``
-    * ``brew install scipy --with-openblas``
+    * ``brew install numpy ``
+    * ``brew install scipy``
     * ``brew install matplotlib``
     * ``brew install hdf5``
     * ``pip install h5py``
@@ -30,6 +29,8 @@
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7 /usr/bin/python2.7.9`` (for Yosemite, for older OS X you may need to adjust the paths)
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7-config ./python2.7.9-config``
     * Start R in the console and type: install.packages("rPython", type = "source")
+  * Install scLVM:
+    * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTAL scLVM_0.99.1.tar.gz``
 
 * In case ``pip install limix`` doesn't work, you can try to install limix from source
   * Install scons (e.g. using ``brew install scons`` on Mac)
