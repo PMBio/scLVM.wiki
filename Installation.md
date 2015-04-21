@@ -11,9 +11,9 @@
 
 * If you would like to use the R package you need to install [rPython](http://cran.r-project.org/web/packages/rPython/). In case you have several python versions installed on your machine, have a look [here](http://cran.r-project.org/web/packages/rPython/INSTALL) on how you can make sure you use the correct version (2.7).
  
-* For a clean Mac OS X install you can try the following:
+* For a clean Mac OS X install you can try the following commands in the terminal:
   * Set up homebrew:
-    * ``ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)``
+    * ``ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"``
     * ``brew tap homebrew/python`` # numpy, scipy, matplotlib etc
     * ``brew update && brew upgrade``
   * Install python: ``brew install python``
@@ -28,12 +28,12 @@
     * ``export RPYTHON_PYTHON_VERSION=2.7.9``
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7 /usr/bin/python2.7.9`` (for Yosemite, for older OS X you may need to adjust the paths)
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7-config ./python2.7.9-config``
-    * Start R in the console and type: install.packages("rPython", type = "source")
+    * Start R in the console and type: ``install.packages("rPython", type = "source")``. If this gives you errors, you can also simply try ``install.packages("rPython")
   * Install scLVM:
     * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTALL scLVM_0.99.1.tar.gz``
 
 * In case ``pip install limix`` doesn't work, you can try to install limix from source
-  * Install scons (e.g. using ``brew install scons`` on Mac)
+  * Install scons, pandas and swig (e.g. using ``brew install scons``, ``brew install swig`` and ``pip install pandas`` on Mac)
   * Download/clone limix from github
   * In the limix-master folder type ``scons -j 4 --reswig --CXXflags=--stdlib=libc++``
 
