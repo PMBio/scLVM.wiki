@@ -1,11 +1,10 @@
-* scLVM is mainly written in python and particularly easy to install using the [anaconda](https://store.continuum.io/cshop/anaconda) python distribution. For Mac OS X, we recommend installing the python dependencies using [homebrew](http://brew.sh).
+* scLVM is mainly written in python, but we also provide a selft-contained R package. For Mac OS X, we recommend installing the necessary python dependencies using [homebrew](http://brew.sh). For other OS, the following python dependencies are particularly easy to install using the [anaconda](https://store.continuum.io/cshop/anaconda) python distribution: 
  
-* It requires Python 2.7 with
-  - scipy, h5py, numpy, pylab
+ * Python 2.7 with scipy, h5py, numpy and pylab
 
-* scLVM relies heavily on [limix](https://github.com/PMBio/limix) (version 0.6.4 or higher), which can be installed using ``pip install limix`` on most systems (see also below if this doesn't work).
+ * scLVM relies heavily on [limix](https://github.com/PMBio/limix) (version 0.6.4 or higher), which can be installed using ``pip install limix`` on most systems (see also below if this doesn't work).
 
-* If you would like to use the non-linear GPLVM for visualisation, you we suggest you use the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
+ * If you would like to use the non-linear GPLVM for visualisation, you we suggest you use the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
 
 * Preprocessing setps are executed in R and require R>3.0
 
@@ -28,7 +27,7 @@
     * ``export RPYTHON_PYTHON_VERSION=2.7.9``
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7 /usr/bin/python2.7.9`` (for Yosemite, for older OS X you may need to adjust the paths)
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7-config ./python2.7.9-config``
-    * Start R in the console and type: ``install.packages("rPython", type = "source")``. If this gives you errors, you can also simply try ``install.packages("rPython")
+    * Start R in the console and type: ``install.packages("rPython", type = "source")``. If this gives you errors, you can also simply try ``install.packages("rPython")``
   * Install scLVM:
     * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTALL scLVM_0.99.1.tar.gz``
 
