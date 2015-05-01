@@ -2,9 +2,9 @@
  
  * Python 2.7 with scipy, h5py, numpy and pylab
 
- * scLVM relies heavily on [limix](https://github.com/PMBio/limix) (version 0.6.4 or higher), which can be installed using ``pip install limix`` on most systems (see also below if this doesn't work).
+* scLVM relies heavily on [limix](https://github.com/PMBio/limix) (version 0.6.4 or higher), which can be installed using ``pip install limix`` on most systems (see also below if this doesn't work).
 
- * If you would like to use the non-linear GPLVM for visualisation, you we suggest you use the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
+* If you would like to use the non-linear GPLVM for visualisation, you we suggest you use the [GPy](https://github.com/SheffieldML/GPy) package. This can be installed using `pip install GPy` 
 
 * Preprocessing setps are executed in R and require R>3.0
 
