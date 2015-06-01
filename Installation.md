@@ -31,9 +31,5 @@
   * Install scLVM:
     * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTALL scLVM_0.99.1.tar.gz``
 
-* In case ``pip install limix`` doesn't work, you can try to install limix from source
-  * Install scons, pandas and swig (e.g. using ``brew install scons``, ``brew install swig`` and ``pip install pandas`` on Mac)
-  * Download/clone limix from github
-  * In the limix-master folder type ``scons -j 4 --reswig --CXXflags=--stdlib=libc++``
 
     
