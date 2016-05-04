@@ -26,7 +26,7 @@
   * Install rPython. As we now have 2 python versions coexisting (the brew one and the native Mac one), we need to tell R to use the correct (brew) version.
     * ``export RPYTHON_PYTHON_VERSION=2.7.9``
     * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7 /usr/bin/python2.7.9`` (for Yosemite, for older OS X you may need to adjust the paths)
-    * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7-config ./python2.7.9-config``
+    * ``sudo ln -s /usr/local/Cellar/python/2.7.9/bin/python2.7-config /usr/bin/python2.7.9-config``
     * Start R in the console and type: ``install.packages("rPython", type = "source")``. If this gives you errors, you can also simply try ``install.packages("rPython")``
   * Install scLVM:
     * After downloading the scLVM_0.99.1.tar.gz file type: ``R CMD INSTALL scLVM_0.99.1.tar.gz``
